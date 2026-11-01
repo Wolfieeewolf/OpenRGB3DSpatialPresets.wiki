@@ -1,0 +1,1 @@
+Content pack · [Presets](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPresets) · [Plugin](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin) · [Plugin wiki](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin/wiki)
