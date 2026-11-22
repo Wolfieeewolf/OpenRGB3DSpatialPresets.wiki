@@ -10,7 +10,7 @@ If this wiki and the plugin [`Documentation/`](https://github.com/Wolfieeewolf/O
 
 | Page | What it covers |
 | --- | --- |
-| [Getting Started](Getting-Started) | Install the pack, smoke test |
+| [Getting Started](Getting-Started) | Install the pack (start here) |
 | [Folder Map](Folder-Map) | What each top-level folder is for |
 | [Controller Presets](Controller-Presets) | Layout JSON, catalog, PR checklist |
 | [Effects and Tools](Effects-and-Tools) | `.fs` / `.kernel` / `.fx` authorship pointers |
