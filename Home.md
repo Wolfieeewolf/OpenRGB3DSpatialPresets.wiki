@@ -2,7 +2,7 @@
 
 Drop-in **content pack** for the [OpenRGB 3D Spatial](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin) plugin: controller layouts, effect looks, Action tools, triggers, and Movie Sync helpers.
 
-The plugin is the **engine**. This repo is the **looks**. Install is copy-paste into the plugin AppData root — [README](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPresets/blob/master/README.md).
+The plugin plays the content; this repository provides it. Installation is a copy into the plugin data folder, described in [Getting Started](Getting-Started).
 
 If this wiki and the plugin [`Documentation/`](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin/tree/main/Documentation) disagree on engine behaviour, **trust the plugin docs**.
 

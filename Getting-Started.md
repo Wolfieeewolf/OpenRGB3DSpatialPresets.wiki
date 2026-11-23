@@ -1,10 +1,10 @@
 # Getting Started
 
-The [OpenRGB 3D Spatial plugin](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin) is only the engine — it ships with **no effects**. This pack is where the looks, tools and device layouts come from. Without it the Effect Library is empty and pressing Start does nothing.
+The [OpenRGB 3D Spatial plugin](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin) contains no effects of its own. This pack provides the effects, tools and device layouts; without it, the Effect Library is empty.
 
 ## 1. Install the plugin first
 
-Follow the [plugin Getting Started guide](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin/wiki/Getting-Started) (Windows users: don't skip the two Qt DLLs).
+Follow the plugin's [Getting Started](https://github.com/Wolfieeewolf/OpenRGB3DSpatialPlugin/wiki/Getting-Started) guide, including the Qt files it lists for your OS.
 
 ## 2. Download this pack
 
@@ -19,19 +19,19 @@ Copy into the plugin folder (create it if it doesn't exist):
 | Windows | `%AppData%\OpenRGB\plugins\settings\OpenRGB3DSpatialPlugin\` |
 | Linux / macOS | `~/.config/OpenRGB/plugins/settings/OpenRGB3DSpatialPlugin/` |
 
-| Folder | You get | Need it? |
+| Folder | Contents | Required |
 | --- | --- | --- |
-| `effects/` | All the looks in the **Effect Library** | **Yes** |
+| `effects/` | Effects shown in the **Effect Library** | Yes |
 | `controllers/` | Ready-made device layouts (**Object Creator → Add from preset**) | Recommended |
-| `action-editor/` | Tools for building your own light shows | If you use Actions |
-| `triggers/` | Lighting that fires on events | If you use Triggers |
-| `movie-sync/` | Lighting synced to video (VLC) | If you use Movie Sync |
+| `action-editor/` | Tools for building light shows | For Actions |
+| `triggers/` | Lighting played on events | For Triggers |
+| `movie-sync/` | Lighting synchronised with video in VLC | For Movie Sync |
 
-If you've customised `triggers.json` or swatches, merge rather than overwrite.
+If you have customised `triggers.json` or the Action Editor swatches, merge the files rather than overwriting them.
 
 ## 4. Restart OpenRGB
 
-Effects show up under **Run → Effect Library**. To update, download again and copy over the top.
+Effects appear under **Run → Effect Library**. To update, download the latest version and copy it over the existing folders.
 
 ## For content authors: smoke test
 
